@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Marketing A to Z — 3D Animation</title>
+<meta name="claude:search" content="A cinematic, auto-playing 3D animation that explains digital marketing: what it is, why it matters, what it is and is not, then one scene per letter from A (Analytics) to Z (ZMOT) with glowing extruded letters and animated 3D objects. Play, pause, skip, jump to any letter and optional voice narration. Like an animated explainer video or motion-graphics course.">
+<meta name="description" content="An animated 3D explainer: what digital marketing is, what it is not, and 26 core ideas from A to Z.">
+<meta name="theme-color" content="#04050d">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }</script>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="top">
+  <div class="brand"><span class="dot"></span>Digital Marketing <b>A→Z</b></div>
+  <div id="counter">1 / 33</div>
+</header>
+
+<section id="caption" class="caption" aria-live="polite"></section>
+
+<footer class="controls">
+  <div id="bar"><span></span></div>
+  <div class="row">
+    <button id="restart" aria-label="Restart" title="Restart">⟲</button>
+    <button id="prev" aria-label="Previous" title="Previous (←)">⏮</button>
+    <button id="play" class="primary" aria-label="Play">▶</button>
+    <button id="next" aria-label="Next" title="Next (→)">⏭</button>
+    <button id="voice" class="pill" title="Voice narration">🔈 Voice off</button>
+    <nav id="strip" aria-label="Jump to chapter"></nav>
+  </div>
+</footer>
+
+<div id="intro-screen">
+  <div class="card">
+    <p class="kicker">Animated 3D explainer</p>
+    <h1>Digital Marketing<br><span>from A to Z</span></h1>
+    <p>What it is, what it is not, and 26 essential ideas, explained scene by scene in 3D. About 4–5 minutes.</p>
+    <label class="check"><input type="checkbox" id="startVoice" checked> Play with voice narration</label>
+    <button id="start" class="primary big" disabled>Loading 3D…</button>
+    <p id="loading" class="muted">Preparing 3D scenes…</p>
+    <p class="muted small">Space = play/pause · ← → = previous/next · tap a letter to jump</p>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
